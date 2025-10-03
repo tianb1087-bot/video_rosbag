@@ -1,0 +1,144 @@
+[0.000000] (-) TimerEvent: {}
+[0.000122] (-) JobUnselected: {'identifier': 'PahoMqttCpp'}
+[0.000239] (-) JobUnselected: {'identifier': 'paho.mqtt.c'}
+[0.000258] (record_video) JobQueued: {'identifier': 'record_video', 'dependencies': OrderedDict()}
+[0.000275] (record_video) JobStarted: {'identifier': 'record_video'}
+[0.003376] (record_video) JobProgress: {'identifier': 'record_video', 'progress': 'cmake'}
+[0.003586] (record_video) Command: {'cmd': ['/usr/bin/cmake', '/home/auto/remotedriving-videorecord-adcu/record_video', '-DCMAKE_INSTALL_PREFIX=/home/auto/remotedriving-videorecord-adcu/install/record_video'], 'cwd': '/home/auto/remotedriving-videorecord-adcu/build/record_video', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'auto'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/auto'), ('OLDPWD', '/home/auto/桌面'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '1451'), ('SYSTEMD_EXEC_PID', '1651'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/auto/remotedriving-videorecord-adcu/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'auto'), ('JOURNAL_STREAM', '8:16268'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'auto'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/auto/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/auto/.local/bin'), ('SESSION_MANAGER', 'local/auto-B760M-AORUS-ELITE-WIFI6E-D4-GEN5:@/tmp/.ICE-unix/1623,unix/auto-B760M-AORUS-ELITE-WIFI6E-D4-GEN5:/tmp/.ICE-unix/1623'), ('INVOCATION_ID', 'de906e7eeb084d25b42db8153d63734d'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.GH8GD3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/auto/remotedriving-videorecord-adcu/install/record_video:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:93297a91-49aa-40c6-b0aa-3f2c3a6d3046'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/auto/remotedriving-videorecord-adcu/build/record_video'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/auto/remotedriving-videorecord-adcu/install/record_video:/opt/ros/humble')]), 'shell': False}
+[0.036420] (record_video) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.099732] (-) TimerEvent: {}
+[0.100713] (record_video) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.106750] (record_video) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.149139] (record_video) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.152469] (record_video) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.152609] (record_video) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.152800] (record_video) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.154194] (record_video) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.199873] (-) TimerEvent: {}
+[0.208136] (record_video) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.211665] (record_video) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.211810] (record_video) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.212040] (record_video) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.212847] (record_video) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.300006] (-) TimerEvent: {}
+[0.324934] (record_video) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.367178] (record_video) StdoutLine: {'line': b'-- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.386911] (record_video) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.388736] (record_video) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.392059] (record_video) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.397050] (record_video) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.400064] (-) TimerEvent: {}
+[0.403591] (record_video) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.421481] (record_video) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.422462] (record_video) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.467321] (record_video) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.500138] (-) TimerEvent: {}
+[0.503137] (record_video) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.522235] (record_video) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.526308] (record_video) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[0.600273] (-) TimerEvent: {}
+[0.603930] (record_video) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[0.604235] (record_video) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[0.655123] (record_video) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[0.656173] (record_video) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[0.688248] (record_video) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[0.700319] (-) TimerEvent: {}
+[0.702178] (record_video) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.705784] (record_video) StdoutLine: {'line': b'-- Found rosbag2_cpp: 0.15.15 (/opt/ros/humble/share/rosbag2_cpp/cmake)\n'}
+[0.729363] (record_video) StdoutLine: {'line': b'-- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") \n'}
+[0.729905] (record_video) StdoutLine: {'line': b"-- Checking for module 'libavformat'\n"}
+[0.738201] (record_video) StdoutLine: {'line': b'--   Found libavformat, version 58.76.100\n'}
+[0.779901] (record_video) StdoutLine: {'line': b"-- Checking for module 'libavcodec'\n"}
+[0.800495] (-) TimerEvent: {}
+[0.805620] (record_video) StdoutLine: {'line': b'--   Found libavcodec, version 58.134.100\n'}
+[0.876109] (record_video) StdoutLine: {'line': b"-- Checking for module 'libavutil'\n"}
+[0.900718] (-) TimerEvent: {}
+[0.903346] (record_video) StdoutLine: {'line': b'--   Found libavutil, version 56.70.100\n'}
+[0.971102] (record_video) StdoutLine: {'line': b"-- Checking for module 'libswscale'\n"}
+[0.996477] (record_video) StdoutLine: {'line': b'--   Found libswscale, version 5.9.100\n'}
+[1.000779] (-) TimerEvent: {}
+[1.043615] (record_video) StdoutLine: {'line': b"-- Checking for module 'libswresample'\n"}
+[1.069366] (record_video) StdoutLine: {'line': b'--   Found libswresample, version 3.9.100\n'}
+[1.100913] (-) TimerEvent: {}
+[1.135279] (record_video) StdoutLine: {'line': b"-- Checking for module 'libavdevice'\n"}
+[1.151560] (record_video) StdoutLine: {'line': b'--   Found libavdevice, version 58.13.100\n'}
+[1.201031] (-) TimerEvent: {}
+[1.240408] (record_video) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.245737] (record_video) StdoutLine: {'line': b'-- Generating done\n'}
+[1.247640] (record_video) StdoutLine: {'line': b'-- Build files have been written to: /home/auto/remotedriving-videorecord-adcu/build/record_video\n'}
+[1.253366] (record_video) CommandEnded: {'returncode': 0}
+[1.253727] (record_video) JobProgress: {'identifier': 'record_video', 'progress': 'build'}
+[1.254101] (record_video) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/auto/remotedriving-videorecord-adcu/build/record_video', '--', '-j20', '-l20'], 'cwd': '/home/auto/remotedriving-videorecord-adcu/build/record_video', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'auto'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/auto'), ('OLDPWD', '/home/auto/桌面'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '1451'), ('SYSTEMD_EXEC_PID', '1651'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/auto/remotedriving-videorecord-adcu/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'auto'), ('JOURNAL_STREAM', '8:16268'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'auto'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/auto/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/auto/.local/bin'), ('SESSION_MANAGER', 'local/auto-B760M-AORUS-ELITE-WIFI6E-D4-GEN5:@/tmp/.ICE-unix/1623,unix/auto-B760M-AORUS-ELITE-WIFI6E-D4-GEN5:/tmp/.ICE-unix/1623'), ('INVOCATION_ID', 'de906e7eeb084d25b42db8153d63734d'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.GH8GD3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/auto/remotedriving-videorecord-adcu/install/record_video:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:93297a91-49aa-40c6-b0aa-3f2c3a6d3046'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/auto/remotedriving-videorecord-adcu/build/record_video'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/auto/remotedriving-videorecord-adcu/install/record_video:/opt/ros/humble')]), 'shell': False}
+[1.301151] (-) TimerEvent: {}
+[1.311281] (record_video) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/record_video.dir/src/record_video/record_info.cpp.o\x1b[0m\n'}
+[1.311934] (record_video) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/record_video.dir/src/record_video_node.cpp.o\x1b[0m\n'}
+[1.401228] (-) TimerEvent: {}
+[1.501442] (-) TimerEvent: {}
+[1.601665] (-) TimerEvent: {}
+[1.701880] (-) TimerEvent: {}
+[1.802082] (-) TimerEvent: {}
+[1.902284] (-) TimerEvent: {}
+[2.002504] (-) TimerEvent: {}
+[2.102688] (-) TimerEvent: {}
+[2.202959] (-) TimerEvent: {}
+[2.303204] (-) TimerEvent: {}
+[2.403424] (-) TimerEvent: {}
+[2.503658] (-) TimerEvent: {}
+[2.603868] (-) TimerEvent: {}
+[2.704083] (-) TimerEvent: {}
+[2.804303] (-) TimerEvent: {}
+[2.904515] (-) TimerEvent: {}
+[3.004694] (-) TimerEvent: {}
+[3.104908] (-) TimerEvent: {}
+[3.205154] (-) TimerEvent: {}
+[3.305376] (-) TimerEvent: {}
+[3.405587] (-) TimerEvent: {}
+[3.505813] (-) TimerEvent: {}
+[3.606036] (-) TimerEvent: {}
+[3.706242] (-) TimerEvent: {}
+[3.806455] (-) TimerEvent: {}
+[3.906623] (-) TimerEvent: {}
+[4.006831] (-) TimerEvent: {}
+[4.107048] (-) TimerEvent: {}
+[4.207321] (-) TimerEvent: {}
+[4.307520] (-) TimerEvent: {}
+[4.407728] (-) TimerEvent: {}
+[4.507948] (-) TimerEvent: {}
+[4.608142] (-) TimerEvent: {}
+[4.708388] (-) TimerEvent: {}
+[4.808668] (-) TimerEvent: {}
+[4.908933] (-) TimerEvent: {}
+[5.009209] (-) TimerEvent: {}
+[5.109483] (-) TimerEvent: {}
+[5.209732] (-) TimerEvent: {}
+[5.310020] (-) TimerEvent: {}
+[5.340125] (record_video) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable record_video\x1b[0m\n'}
+[5.410105] (-) TimerEvent: {}
+[5.510317] (-) TimerEvent: {}
+[5.546967] (record_video) StdoutLine: {'line': b'[100%] Built target record_video\n'}
+[5.552916] (record_video) CommandEnded: {'returncode': 0}
+[5.553465] (record_video) JobProgress: {'identifier': 'record_video', 'progress': 'install'}
+[5.557140] (record_video) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/auto/remotedriving-videorecord-adcu/build/record_video'], 'cwd': '/home/auto/remotedriving-videorecord-adcu/build/record_video', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'auto'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/auto'), ('OLDPWD', '/home/auto/桌面'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '1451'), ('SYSTEMD_EXEC_PID', '1651'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/auto/remotedriving-videorecord-adcu/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'auto'), ('JOURNAL_STREAM', '8:16268'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'auto'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/auto/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/auto/.local/bin'), ('SESSION_MANAGER', 'local/auto-B760M-AORUS-ELITE-WIFI6E-D4-GEN5:@/tmp/.ICE-unix/1623,unix/auto-B760M-AORUS-ELITE-WIFI6E-D4-GEN5:/tmp/.ICE-unix/1623'), ('INVOCATION_ID', 'de906e7eeb084d25b42db8153d63734d'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.GH8GD3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/auto/remotedriving-videorecord-adcu/install/record_video:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:93297a91-49aa-40c6-b0aa-3f2c3a6d3046'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/auto/remotedriving-videorecord-adcu/build/record_video'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/auto/remotedriving-videorecord-adcu/install/record_video:/opt/ros/humble')]), 'shell': False}
+[5.560811] (record_video) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[5.560882] (record_video) StdoutLine: {'line': b'-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/lib/record_video/record_video\n'}
+[5.562265] (record_video) StdoutLine: {'line': b'-- Set runtime path of "/home/auto/remotedriving-videorecord-adcu/install/record_video/lib/record_video/record_video" to ""\n'}
+[5.562325] (record_video) StdoutLine: {'line': b'-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/launch\n'}
+[5.562352] (record_video) StdoutLine: {'line': b'-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/launch/record_video.launch.py\n'}
+[5.562392] (record_video) StdoutLine: {'line': b'-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/ament_index/resource_index/package_run_dependencies/record_video\n'}
+[5.562416] (record_video) StdoutLine: {'line': b'-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/ament_index/resource_index/parent_prefix_path/record_video\n'}
+[5.562447] (record_video) StdoutLine: {'line': b'-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/environment/ament_prefix_path.sh\n'}
+[5.562474] (record_video) StdoutLine: {'line': b'-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/environment/ament_prefix_path.dsv\n'}
+[5.562502] (record_video) StdoutLine: {'line': b'-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/environment/path.sh\n'}
+[5.562535] (record_video) StdoutLine: {'line': b'-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/environment/path.dsv\n'}
+[5.562562] (record_video) StdoutLine: {'line': b'-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/local_setup.bash\n'}
+[5.562596] (record_video) StdoutLine: {'line': b'-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/local_setup.sh\n'}
+[5.562628] (record_video) StdoutLine: {'line': b'-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/local_setup.zsh\n'}
+[5.562663] (record_video) StdoutLine: {'line': b'-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/local_setup.dsv\n'}
+[5.562695] (record_video) StdoutLine: {'line': b'-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/package.dsv\n'}
+[5.562737] (record_video) StdoutLine: {'line': b'-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/ament_index/resource_index/packages/record_video\n'}
+[5.562780] (record_video) StdoutLine: {'line': b'-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/cmake/record_videoConfig.cmake\n'}
+[5.562807] (record_video) StdoutLine: {'line': b'-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/cmake/record_videoConfig-version.cmake\n'}
+[5.562838] (record_video) StdoutLine: {'line': b'-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/package.xml\n'}
+[5.563559] (record_video) CommandEnded: {'returncode': 0}
+[5.570210] (record_video) JobEnded: {'identifier': 'record_video', 'rc': 0}
+[5.570469] (-) EventReactorShutdown: {}

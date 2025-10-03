@@ -1,0 +1,48 @@
+streams:
+  - width: 1920
+    height: 1080
+    fps: 30
+    bitrate: 8000
+    codec_type: h264
+    view_direction: surrounding_front
+    topic: "/surrounding_front/h26x/compressed" 
+    output_dir: "/home/auto/videos/front"
+    segment_seconds: 300
+  - width: 1920
+    height: 1080
+    fps: 30
+    bitrate: 8000
+    codec_type: h264
+    view_direction: surrounding_left
+    topic: "/surrounding_left/h26x/compressed" 
+    output_dir: "/home/auto/videos/front"
+    segment_seconds: 300
+  - width: 1920
+    height: 1080
+    fps: 30
+    bitrate: 8000
+    codec_type: h264
+    view_direction: surrounding_right
+    topic: "/surrounding_right/h26x/compressed" 
+    output_dir: "/home/auto/videos/front"
+    segment_seconds: 300
+  - width: 1920
+    height: 1080
+    fps: 30
+    bitrate: 8000
+    codec_type: h264
+    view_direction: surrounding_back
+    topic: "/surrounding_back/h26x/compressed" 
+    output_dir: "/home/auto/videos/front"
+    segment_seconds: 300
+  
+rtsp_server_ip: 127.0.0.1
+rtsp_server_port: 554
+# rtsp_server_ip: 58.251.252.214
+# rtsp_server_port: 5540
+# server_ip: 159.75.147.122
+# server_port: 1554
+
+mqtt_server_ip: 127.0.0.1
+mqtt_server_port: 1883
+vin: 000

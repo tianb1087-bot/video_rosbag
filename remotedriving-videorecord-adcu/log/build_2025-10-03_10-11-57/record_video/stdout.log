@@ -1,0 +1,73 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+-- Found rosbag2_cpp: 0.15.15 (/opt/ros/humble/share/rosbag2_cpp/cmake)
+-- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+-- Checking for module 'libavformat'
+--   Found libavformat, version 58.76.100
+-- Checking for module 'libavcodec'
+--   Found libavcodec, version 58.134.100
+-- Checking for module 'libavutil'
+--   Found libavutil, version 56.70.100
+-- Checking for module 'libswscale'
+--   Found libswscale, version 5.9.100
+-- Checking for module 'libswresample'
+--   Found libswresample, version 3.9.100
+-- Checking for module 'libavdevice'
+--   Found libavdevice, version 58.13.100
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/auto/remotedriving-videorecord-adcu/build/record_video
+[ 33%] [32mBuilding CXX object CMakeFiles/record_video.dir/src/record_video/record_info.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/record_video.dir/src/record_video_node.cpp.o[0m
+[100%] [32m[1mLinking CXX executable record_video[0m
+[100%] Built target record_video
+-- Install configuration: ""
+-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/lib/record_video/record_video
+-- Set runtime path of "/home/auto/remotedriving-videorecord-adcu/install/record_video/lib/record_video/record_video" to ""
+-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/launch
+-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/launch/record_video.launch.py
+-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/ament_index/resource_index/package_run_dependencies/record_video
+-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/ament_index/resource_index/parent_prefix_path/record_video
+-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/environment/ament_prefix_path.sh
+-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/environment/ament_prefix_path.dsv
+-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/environment/path.sh
+-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/environment/path.dsv
+-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/local_setup.bash
+-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/local_setup.sh
+-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/local_setup.zsh
+-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/local_setup.dsv
+-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/package.dsv
+-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/ament_index/resource_index/packages/record_video
+-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/cmake/record_videoConfig.cmake
+-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/cmake/record_videoConfig-version.cmake
+-- Installing: /home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/package.xml

@@ -1,0 +1,10 @@
+/home/auto/remotedriving-videorecord-adcu/build/record_video/CMakeFiles/uninstall.dir
+/home/auto/remotedriving-videorecord-adcu/build/record_video/CMakeFiles/record_video_uninstall.dir
+/home/auto/remotedriving-videorecord-adcu/build/record_video/CMakeFiles/record_video.dir
+/home/auto/remotedriving-videorecord-adcu/build/record_video/CMakeFiles/test.dir
+/home/auto/remotedriving-videorecord-adcu/build/record_video/CMakeFiles/edit_cache.dir
+/home/auto/remotedriving-videorecord-adcu/build/record_video/CMakeFiles/rebuild_cache.dir
+/home/auto/remotedriving-videorecord-adcu/build/record_video/CMakeFiles/list_install_components.dir
+/home/auto/remotedriving-videorecord-adcu/build/record_video/CMakeFiles/install.dir
+/home/auto/remotedriving-videorecord-adcu/build/record_video/CMakeFiles/install/local.dir
+/home/auto/remotedriving-videorecord-adcu/build/record_video/CMakeFiles/install/strip.dir

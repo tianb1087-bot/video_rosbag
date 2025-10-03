@@ -1,0 +1,17 @@
+/home/auto/remotedriving-videorecord-adcu/install/record_video/lib/record_video/record_video
+/home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/launch/record_video.launch.py
+/home/auto/remotedriving-videorecord-adcu/install/record_video/share/ament_index/resource_index/package_run_dependencies/record_video
+/home/auto/remotedriving-videorecord-adcu/install/record_video/share/ament_index/resource_index/parent_prefix_path/record_video
+/home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/environment/ament_prefix_path.sh
+/home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/environment/ament_prefix_path.dsv
+/home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/environment/path.sh
+/home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/environment/path.dsv
+/home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/local_setup.bash
+/home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/local_setup.sh
+/home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/local_setup.zsh
+/home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/local_setup.dsv
+/home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/package.dsv
+/home/auto/remotedriving-videorecord-adcu/install/record_video/share/ament_index/resource_index/packages/record_video
+/home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/cmake/record_videoConfig.cmake
+/home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/cmake/record_videoConfig-version.cmake
+/home/auto/remotedriving-videorecord-adcu/install/record_video/share/record_video/package.xml
